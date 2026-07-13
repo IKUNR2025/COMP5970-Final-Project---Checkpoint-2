@@ -1,76 +1,94 @@
 # Tower Guardian Defense
 
-## COMP5970 Final Project - Checkpoint 1
+## COMP5970 Final Project - Checkpoint 2
 
-Tower Guardian Defense is a 3D tower defense game made in Unity. The player controls a guardian character and protects a central crystal tower from monster enemies. In this checkpoint, the game includes a basic playable scene, player movement, camera follow, UI, enemies, shooting, tower attack, gold, NPC interaction, upgrades, and background music.
+Tower Guardian Defense is a 3D tower defense action game made in Unity. The player controls a guardian character and protects a central crystal tower from monster attacks. The player can move around the map, shoot enemies, collect gold, buy upgrades from an NPC, and build automatic defense turrets.
 
-## Features
+## Game Concept
 
-* 3D defense map
-* Player movement with WASD or arrow keys
+The player is a guardian defending a magical crystal tower. Monsters spawn from the enemy gate and move toward the tower. The player must defeat the monsters before they destroy the tower. Gold earned from defeated monsters can be used to buy player upgrades or build automatic turrets.
+
+## Current Features
+
+* Playable 3D defense map
+* Controllable player character
 * Camera follow system
-* Central crystal tower and base zone
-* Enemy gate and wall layout
-* Three enemy dummy targets
+* Central crystal tower with health
+* Tower health UI displayed above the crystal tower
+* Enemy spawning system
+* Enemy movement toward the tower
+* Enemy damage and death system
+* Gold reward system
+* Gold UI
+* Defeated enemy progress UI
+* Objective and interaction UI
 * Player shooting system
-* Enemy health system
-* Gold reward when enemies are defeated
-* UI for gold, objective, and interaction text
-* Crystal tower area attack
-* NPC merchant interaction
-* Upgrade system for speed and bullet damage
+* Crystal tower area attack system
+* NPC upgrade shop
+* Player can buy speed and bullet damage upgrades
+* Defense building purchase system
+* Player can spend gold to build an automatic turret
+* Automatic turret attacks nearby enemies
 * Background music
+* Win condition
+* Lose condition
+* Restart flow
 
 ## Controls
 
-* WASD / Arrow Keys: Move
-* Space: Shoot
-* E: Buy upgrade near the merchant
-* G: Add test gold for checkpoint testing
+* WASD / Arrow Keys: Move the player
+* Space: Shoot energy bullet
+* E: Interact with NPC or build spot
+* G: Test key to add gold during development
+* R: Restart after win or game over
 
-## Gameplay
+## Gameplay Objective
 
-The player moves around a small 3D defense map and protects the crystal tower. The player can shoot enemies with energy bullets. When enemies are defeated, they disappear and give gold.
+Defend the crystal tower and defeat 10 monsters. If the crystal tower health reaches 0, the player loses. If the player defeats 10 monsters, the player wins.
 
-When the player moves close to the base zone, the crystal tower becomes active and automatically uses an area attack on nearby enemies. The player can also interact with the merchant NPC and spend gold to buy an upgrade. The upgrade increases player speed and bullet damage.
+## Gameplay Systems
 
-## Main Systems
+### Enemy System
 
-### Player
+Enemies spawn from the enemy gate and move toward the crystal tower. If an enemy reaches the tower, it damages the tower and disappears.
 
-The player can move with the keyboard and shoot bullets with Space.
+### Player Combat
 
-### Enemy
+The player can shoot energy bullets by pressing Space. Bullets damage enemies, and defeated enemies give gold.
 
-Enemies have health. They take damage from player bullets and the crystal tower. When their health reaches zero, they are destroyed and give gold.
+### Crystal Tower Defense
 
-### Crystal Tower
+When the player moves close to the base area, the crystal tower activates and deals area damage to nearby enemies.
 
-The crystal tower activates when the player is close to the base. It automatically attacks enemies in range and deals area damage.
+### Gold and Upgrade System
 
-### Merchant NPC
+The player earns gold by defeating enemies. Gold can be spent at the NPC merchant to increase player movement speed and bullet damage.
 
-The merchant lets the player buy an upgrade by pressing E. The upgrade costs gold and improves the player.
+### Defense Building System
 
-### UI
+The player can spend gold at a build spot to create an automatic turret. The turret detects nearby enemies and shoots them automatically.
 
-The UI shows the player’s gold, current objective, and interaction messages.
+## Win and Lose Conditions
 
-### Audio
+* Win: Defeat 10 monsters.
+* Lose: Crystal tower health reaches 0.
+* Restart: Press R after the game ends.
 
-The game has background music. The music was created using AI.
+## Known Issues
 
-## Planned Features
+* Some models and materials are still placeholder objects.
+* UI styling may be improved in the final version.
+* Some audio and visual effects may be replaced or polished later.
 
-* Monster waves
-* Tower health
-* Game over system
-* More enemies
-* More upgrades
-* Defensive buildings
-* Better visual effects
-* Start menu and restart system
+## Planned Final Improvements
 
-## External Assets
+* Add more visual polish
+* Improve materials and lighting
+* Add more sound effects
+* Add better enemy variety
+* Improve level decoration
+* Add final demo build and itch.io upload
 
-The background music was created using AI. Other current objects are made with Unity primitive objects and placeholder materials.
+## External Assets and Resources
+
+Background music and any external assets used will be listed here before the final submission.
