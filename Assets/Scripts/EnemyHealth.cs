@@ -24,6 +24,7 @@ public class EnemyHealth : MonoBehaviour
         if (GameManager.instance != null)
         {
             GameManager.instance.AddGold(goldReward);
+            GameManager.instance.EnemyDefeated();
             GameManager.instance.ShowInteractionText("Enemy defeated! +" + goldReward + " Gold");
         }
 
